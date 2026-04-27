@@ -23,9 +23,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-)p_v!+-wvgruw9i&2q+wg+wb5vs(btmrz-9^@zj)@r4tazpv0n'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['i-emhana.kz', 'www.i-emhana.kz', '127.0.0.1', ]
 
 
 # Application definition
@@ -121,3 +121,6 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 LOGIN_URL = 'emhana:login'
 LOGIN_REDIRECT_URL = 'emhana:dashboard'
 LOGOUT_REDIRECT_URL = 'emhana:login'
+
+import os
+STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
